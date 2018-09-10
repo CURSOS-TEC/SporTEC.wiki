@@ -1,6 +1,9 @@
 Welcome to the SporTEC wiki!
 # SporTEC
 
+***
+
+
 ##  Aspectos Generales
 El objetivo de este proyecto es crear una aplicación en Android que consuma recursos
 de un servidor web creado en Node.js y utilice MongoDB como el repositorio de datos
@@ -44,7 +47,26 @@ lateral y en el centro el nombre de la pantalla.
     * **b.** El menú lateral debe mostrar la foto de perfil y el nombre de usuario en la parte
 superior. En la parte inferior se muestra el listado de nombres de pantallas
 junto a la opción para cerrar sesión. Todas las opciones deben contener un
+
 ícono posicionado al lado izquierdo.
     * **c.** El muro de noticias muestra la imagen de la noticia del día y el título en la parte
 superior del muro. Debajo muestra todas las demás noticias, estas deben ser
 priorizadas según la preferencia de deportes seleccionada por el usuario.
+
+#  **Buscador de contenido:** Muestra resultados de búsquedas relacionadas a cualquier
+texto que coincida con títulos de noticias, nombres de equipos, nombres de deportes
+o nombres de usuario. Al seleccionar un resultado deberá mostrar la pantalla
+correspondiente al tipo de contenido.
+# **Pantalla perfil de usuario:** Muestra y permite editar la información del usuario, como
+el nombre, foto de perfil, deportes de preferencia.
+## **Pantalla noticia:** Muestra el contenido de una noticia, en la parte superior la imagen
+(en caso de tener una), el título de la noticia y el contenido debajo de ella.
+## **Pantalla historial de resultados:** Muestra un listado de resultado a partidos o
+competiciones en los que mi equipo participó, o el listado de resultados en general.
+## **Pantalla perfil equipo:** Muestra el nombre del equipo, una foto y un listado con los
+miembros del equipo. En esta pantalla se puede enviar la invitación a otro usuario
+para unirlo al equipo o eliminarlo.
+## **Pantalla retos:** Por medio de un tab layout en la primera opción se muestra un listado
+con los retos asignados a mi equipo. La segunda opción muestra un listado de los
+equipos activos ordenados por mayor cantidad de competiciones ganadas, cada ítem
+debe tener la opción para registrar un reto a ese equipo.
