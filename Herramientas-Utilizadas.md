@@ -13,3 +13,13 @@ https://apetools.webprofusion.com/app/#/tools/imagegorilla
 http://www.christianpeeters.com/android-tutorials/android-create-gradient-background-via-xml/
 ## Frames
 https://www.youtube.com/watch?v=7zaKUc2zfpI
+
+## Take Picture
+https://www.youtube.com/watch?v=ondCeqlAwEI
+
+## Sanckbars
+https://materialdoc.com/components/snackbars-and-toasts/
+http://www.sgoliver.net/blog/notificaciones-en-android-iv-snackbar/
+
+## Multiple Choice
+https://android--code.blogspot.com/2015/08/android-alertdialog-multichoice.html
