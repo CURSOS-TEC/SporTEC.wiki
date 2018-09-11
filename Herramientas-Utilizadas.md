@@ -1,4 +1,44 @@
 # Herramientas
+# Recursos importantes.
+## Generación de Asstes para la aplicación:
+
+Ape Tools, generador de recursos, íconos y splash screen para la aplicación.
+[Enlace oficial](https://apetools.webprofusion.com/app/#/tools/imagegorilla)
+
+## Generador para crómática de colores basado en material desing.
+
+Este genrador permite seleccionar una serie de colores y definir un archivo en formato XML sobre la cromática de la aplicación basada en pautas para el desarrollo de las aplicaciones android.
+[Enlace oficial](https://www.materialpalette.com/lime/blue-grey)
+
+## Guía para la creación de splash screens de la aplicación: 
+La implementación utilizada en este template permite estalbecer un tema que define el splash screen, dicho tema es cambiado por el tema básico de la aplicación antes de la llamda del método "**on create**".
+[Enlace oficial](https://android.jlelse.eu/the-complete-android-splash-screen-guide-c7db82bce565)
+
+## Uso de Picasso para visualizar imágenes en Imageviewers de forma dinámica:
+
+[Referencia Oficial Picasso](http://square.github.io/picasso/)
+
+[Imágenes para prototipado](http://placeimg.com/)
+
+Es importante notar que en la docuemtnación de Picasso no indica que se debe de usar el permiso en la aplicación: 
+> **Archivo: AndroidManifest.xml**
+```xml 
+<uses-permission android:name="android.permission.INTERNET" />
+```
+## Creación de un Side Menu de Android Personalizable:
+
+[Referencia](https://medium.com/@janishar.ali/navigation-drawer-android-example-8dfe38c66f59)
+
+## Imagen de perfil circular:
+
+Se utiliza el componente que hereda de ImageView de la plataforma de Android: 
+[Enlace de referencia](https://github.com/hdodenhof/CircleImageView)
+
+
+## Iconos Basado en Material Design de Google
+
+[Enlace de Referencia](https://material.io/tools/icons/?icon=info&style=outline)
+
 
 ## Generación de omisión de archivos para repositorio basado en GIT.
 https://www.gitignore.io/
