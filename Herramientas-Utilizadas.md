@@ -41,6 +41,8 @@ Se utiliza el componente que hereda de ImageView de la plataforma de Android:
 
 
 ## Generación de omisión de archivos para repositorio basado en GIT.
+
+Un archivo gitignore especifica intencionalmente archivos sin seguimiento que Git debe ignorar. Los archivos ya rastreados por Git no se ven afectados.
 https://www.gitignore.io/
 
 ## Ícono utilizado
