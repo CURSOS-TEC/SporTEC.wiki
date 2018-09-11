@@ -11,3 +11,5 @@ https://apetools.webprofusion.com/app/#/tools/imagegorilla
 
 ## Gradientes: 
 http://www.christianpeeters.com/android-tutorials/android-create-gradient-background-via-xml/
+## Frames
+https://www.youtube.com/watch?v=7zaKUc2zfpI
