@@ -2,3 +2,12 @@
 
 ## Generación de omisión de archivos para repositorio basado en GIT.
 https://www.gitignore.io/
+
+## Ícono utilizado
+https://www.flaticon.com/free-icon/trophy_420105#term=sport&page=1&position=57 
+## Generación de Assest: Íconos
+
+https://apetools.webprofusion.com/app/#/tools/imagegorilla
+
+## Gradientes: 
+http://www.christianpeeters.com/android-tutorials/android-create-gradient-background-via-xml/
