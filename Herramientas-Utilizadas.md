@@ -65,3 +65,6 @@ http://www.sgoliver.net/blog/notificaciones-en-android-iv-snackbar/
 
 ## Multiple Choice
 https://android--code.blogspot.com/2015/08/android-alertdialog-multichoice.html
+
+## Round Buttons
+https://www.youtube.com/watch?v=plQIpqBcdQE
