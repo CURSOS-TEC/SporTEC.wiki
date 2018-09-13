@@ -69,15 +69,3 @@ https://android--code.blogspot.com/2015/08/android-alertdialog-multichoice.html
 ## Round Buttons
 https://www.youtube.com/watch?v=plQIpqBcdQE
 
-## Mongo Hosting
-**mLab: Cloud**: https://mlab.com/
-* DataBase Name: sporttec
-* User: soaserver
-* Password: soa4ID
-
-## Integración MongoDB usando LoopBack
-Datasource: mongodb://soaserver:soa4ID@ds255262.mlab.com:55262/sporttec
-
-## Node Hosting:
-https://www.openshift.com/
-Credenciales con Google.
