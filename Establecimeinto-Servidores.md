@@ -17,6 +17,6 @@ Datasource: mongodb://soaserver:soa4ID@ds255262.mlab.com:55262/sporttec
 Configuración del servidor.
 
 * Instalación de snap: Inhttps://docs.snapcraft.io/core/install-linux-mint
-* Instalación de heroku cli: sudo snap install --classic heroku 
+* Instalación de heroku cli: sudo wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh
 * Doc: https://medium.com/@grantspilsbury/build-and-deploy-a-node-express-server-to-heroku-in-10-steps-70c936ab15dc
 
