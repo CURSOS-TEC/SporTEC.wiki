@@ -19,4 +19,6 @@ Configuración del servidor.
 * Instalación de snap: Inhttps://docs.snapcraft.io/core/install-linux-mint
 * Instalación de heroku cli: sudo wget -qO- https://toolbelt.heroku.com/install-ubuntu.sh | sh
 * Doc: https://medium.com/@grantspilsbury/build-and-deploy-a-node-express-server-to-heroku-in-10-steps-70c936ab15dc
-
+* Doc2: https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up
+* git push heroku master
+* heroku open
