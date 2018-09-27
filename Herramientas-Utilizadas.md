@@ -25,6 +25,8 @@ Es importante notar que en la docuemtnación de Picasso no indica que se debe de
 ```xml 
 <uses-permission android:name="android.permission.INTERNET" />
 ```
+La conversión de datos se hace a través de Imagen a String y  String a Imagen.
+[Conversión de String <----> Bitmap](https://stackoverflow.com/questions/13562429/how-many-ways-to-convert-bitmap-to-string-and-vice-versa)
 ## Creación de un Side Menu de Android Personalizable:
 
 [Referencia](https://medium.com/@janishar.ali/navigation-drawer-android-example-8dfe38c66f59)
